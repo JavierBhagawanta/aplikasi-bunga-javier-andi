@@ -1,0 +1,42 @@
+{
+  "skenario": "S3",
+  "macro_f1_validation": 0.9196240727535157,
+  "ukuran_model_byte": 10283500,
+  "waktu_inferensi_rata_rata_ms": 6.896430433334899,
+  "dipilih_dari": "validation",
+  "model_sha256": {
+    "S1": "132e7984891be5203c55cf3c604172d2b14d96b82bbb3d1d8ef319d8355ae467",
+    "S2": "c729699cef9131e9802ec9226bf3d3dcb5554e3e06c6599bfea7d8bc585460f0",
+    "S3": "7433fbbc9c80ba6708f5df36bb1e80e2ac279153038096471011ebc8f45304f2",
+    "S4": "cbeaf0de58f8f1c15538025c6464b61bc23075f21518165b1058dfd6613cd421"
+  },
+  "device_inferensi": "Tesla T4",
+  "model": "MobileNetV2",
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "urutan_label": [
+    "Daisy",
+    "Dandelion",
+    "Mawar",
+    "Bunga matahari",
+    "Tulip"
+  ],
+  "folder_label": [
+    "daisy",
+    "dandelion",
+    "roses",
+    "sunflowers",
+    "tulips"
+  ],
+  "resize": "bilinear",
+  "input_dtype": "float32",
+  "input_rentang": [
+    0,
+    255
+  ],
+  "warna": "RGB",
+  "normalisasi_di_model": "x / 127.5 - 1"
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "nama_file": "11944957684_2cc806276e.jpg",
+    "path_asli": "roses/11944957684_2cc806276e.jpg",
+    "label_asli": "Mawar",
+    "fotografer": "Virginia McMillan",
+    "url": "https://www.flickr.com/photos/27614859@N04/11944957684/",
+    "lisensi": "CC BY 2.0",
+    "prediksi_colab": "Mawar",
+    "skor_colab": [
+      5.7554034e-06,
+      1.2592452e-06,
+      0.8727173,
+      2.1596877e-07,
+      0.1272755
+    ],
+    "sha256": "fc3661df6e8581bba0edb3d01c5466432823231b0f27763339354220b553490d"
+  },
+  {
+    "nama_file": "107693873_86021ac4ea_n.jpg",
+    "path_asli": "tulips/107693873_86021ac4ea_n.jpg",
+    "label_asli": "Tulip",
+    "fotografer": "liz west",
+    "url": "https://www.flickr.com/photos/calliope/107693873/",
+    "lisensi": "CC BY 2.0",
+    "prediksi_colab": "Tulip",
+    "skor_colab": [
+      0.00013694206,
+      1.1816351e-06,
+      0.0007724432,
+      0.00011741359,
+      0.99897206
+    ],
+    "sha256": "cd8981a7030d2becff96d8c5aeafb45e4985c2a6bd8fdca508535ff5e5ec8a59"
+  },
+  {
+    "nama_file": "14154164774_3b39d36778.jpg",
+    "path_asli": "roses/14154164774_3b39d36778.jpg",
+    "label_asli": "Mawar",
+    "fotografer": "Ralph Daily",
+    "url": "https://www.flickr.com/photos/ralphandjenny/14154164774/",
+    "lisensi": "CC BY 2.0",
+    "prediksi_colab": "Tulip",
+    "skor_colab": [
+      3.1499698e-05,
+      2.561159e-07,
+      0.12836799,
+      0.00013104326,
+      0.87146914
+    ],
+    "sha256": "253f1d398be207eacaa3169691b98af97c23394b79fa4f533a21cc47d7e9d19c"
+  },
+  {
+    "nama_file": "12517756805_56b74be742.jpg",
+    "path_asli": "tulips/12517756805_56b74be742.jpg",
+    "label_asli": "Tulip",
+    "fotografer": "Simon Watson",
+    "url": "https://www.flickr.com/photos/simonwatsonphotography/12517756805/",
+    "lisensi": "CC BY 2.0",
+    "prediksi_colab": "Mawar",
+    "skor_colab": [
+      4.748391e-05,
+      1.7941811e-05,
+      0.9062806,
+      2.0678262e-06,
+      0.09365188
+    ],
+    "sha256": "89be36ebfeda713147640c0e2e796b0c46c45b3cc57f4a27d207a725c264ab85"
+  }
+]
